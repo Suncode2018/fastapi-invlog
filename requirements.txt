@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pyodbc
+sqlalchemy
+passlib[bcrypt]
+bcrypt==3.2.0    # <--- เพิ่มบรรทัดนี้เข้ามา
+python-jose[cryptography]
+python-multipart
+pywin32==306
